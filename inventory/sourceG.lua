@@ -3722,6 +3722,31 @@ newItemList = {
     description = "Mágnes loot",
     weight = 0.2,
   },
+  [791] = {
+    name = "Kokainpaszta",
+    description = "Drug Rework",
+    weight = 0.1,
+  },
+  [792] = {
+    name = "Hideg kémiai keverék (kokain)",
+    description = "Drug rework",
+    weight = 0.1,
+  },
+  [793] = {
+    name = "Tiszta kokain bázis (nedves)",
+    description = "Drug rework",
+    weight = 0.1,
+  },
+  [794] = {
+    name = "Aceton",
+    description = "Drug rework",
+    weight = 0.1,
+  },
+  [795] = {
+    name = "Hevített alkaloidkeverék",
+    description = "Drug rework",
+    weight = 0.1,
+  },
 }
 
 restrictedItemIds = {
